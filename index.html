@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PhishLens</title>
+<meta name="claude:search" content="PhishLens, a phishing detector that runs in the browser. Paste an email or link, or upload a QR code image or saved .eml file, and it shows a risk percentage with the reasons and highlighted words. Two-column tool on a light blue-grey page with sample buttons, followed by how it works and test results. Also known as a scam email checker, phishing URL checker or QR code scanner.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>PhishLens</h1>
+  <p>Check an email, link or QR code, and see exactly why it was flagged.</p>
+</header>
+<main>
+  <section class="input">
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" aria-controls="email" id="t-email">Email</button>
+      <button role="tab" aria-selected="false" aria-controls="url" id="t-url">Link</button>
+      <button role="tab" aria-selected="false" aria-controls="qr" id="t-qr">QR code</button>
+    </div>
+
+    <form id="email" role="tabpanel" aria-labelledby="t-email">
+      <label>From <input name="sender" id="f-sender" placeholder="Name &lt;address@domain.com&gt;"></label>
+      <label>Subject <input name="subject" id="f-subject"></label>
+      <label>Message <textarea name="body" id="f-body" rows="11"></textarea></label>
+      <label>Or upload a saved email (.eml) <input type="file" name="file" id="f-eml" accept=".eml"></label>
+      <div class="row"><button class="go">Check email</button>
+      <button type="button" class="link" data-sample="scam">Try a scam</button>
+      <button type="button" class="link" data-sample="real">Try a normal email</button>
+      <button type="button" class="link" data-file="email_with_qr.txt">Try an email with a QR code</button></div>
+    </form>
+
+    <form id="url" role="tabpanel" aria-labelledby="t-url" hidden>
+      <label>Link <input name="url" id="f-url" placeholder="https://" autocomplete="off"></label>
+      <p class="hint">The link is only read as text. It is never opened.</p>
+      <div class="row"><button class="go">Check link</button>
+      <button type="button" class="link" data-link="http://paypal.com.account-verify.example/login">Try a fake link</button>
+      <button type="button" class="link" data-link="https://www.wikipedia.org/wiki/Phishing">Try a real link</button></div>
+    </form>
+
+    <form id="qr" role="tabpanel" aria-labelledby="t-qr" hidden>
+      <label class="drop" id="drop"><span id="dropText">Choose, drop or paste a photo or screenshot with a QR code</span>
+        <img id="preview" alt="" hidden><input type="file" name="file" id="f-image" accept="image/*"></label>
+      <p class="hint">You see where the code leads before your phone opens it.</p>
+      <div class="row"><button class="go">Check QR code</button>
+      <button type="button" class="link" data-file="qr_fake_bank.png">Try a fake bank code</button>
+      <button type="button" class="link" data-file="qr_payment.png">Try a payment code</button>
+      <button type="button" class="link" data-file="qr_safe.png">Try a safe code</button></div>
+    </form>
+    <p class="hint" id="status" role="status">Loading the AI models…</p>
+  </section>
+
+  <section class="output" id="output" aria-live="polite">
+    <p class="empty">The result and the reasons behind it will appear here.</p>
+  </section>
+</main>
+<div class="about">
+  <section>
+    <h2>How it works</h2>
+    <p>PhishLens starts from a standard machine learning phishing detector and adds two features: it explains every result, and it checks QR codes.</p>
+    <ol class="steps">
+      <li><strong>Read the input</strong>Takes the text, sender and links. QR codes are decoded into text.</li>
+      <li><strong>Score with AI</strong>One model reads email wording. Another reads the pattern of a link.</li>
+      <li><strong>Find warning signs</strong>Looks for false senders, fake brands, password requests and hidden links.</li>
+      <li><strong>Calculate the risk</strong>Adds all points. Below 40% looks safe, 70% and above is phishing.</li>
+      <li><strong>Explain the result</strong>Lists each reason and highlights the words that mattered.</li>
+    </ol>
+  </section>
+  <section>
+    <h2>Accuracy drops on unfamiliar email</h2>
+    <p>The first two bars are the complete checks on data not used in training. The other four are the email model tested on a whole collection it had never seen, which is a harder and more realistic test.</p>
+    <ul class="bars">
+      <li><span>Email check</span><i style="width:98.3%"></i><b>98.3%</b></li>
+      <li><span>Link check</span><i style="width:95.3%"></i><b>95.3%</b></li>
+      <li class="hard"><span>Unseen: Ling-Spam</span><i style="width:95.5%"></i><b>95.5%</b></li>
+      <li class="hard"><span>Unseen: SpamAssassin</span><i style="width:93.4%"></i><b>93.4%</b></li>
+      <li class="hard"><span>Unseen: CEAS 2008</span><i style="width:93.1%"></i><b>93.1%</b></li>
+      <li class="hard"><span>Unseen: Enron</span><i style="width:85.2%"></i><b>85.2%</b></li>
+    </ul>
+  </section>
+</div>
+<footer>
+  Everything is checked inside your browser. Emails, links and images are not uploaded. Sample messages are made up. PhishLens can be wrong, so when in doubt, contact the sender another way.
+</footer>
+<script src="vendor/jsQR.js"></script>
+<script type="module" src="app.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

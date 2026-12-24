@@ -1,0 +1,243 @@
+{
+ "BRANDS": {
+  "paypal": [
+   "paypal.com",
+   "paypal.me"
+  ],
+  "google": [
+   "google.com",
+   "google.co.in",
+   "withgoogle.com",
+   "goo.gl"
+  ],
+  "gmail": [
+   "gmail.com",
+   "google.com"
+  ],
+  "microsoft": [
+   "microsoft.com",
+   "microsoftonline.com",
+   "live.com"
+  ],
+  "outlook": [
+   "outlook.com",
+   "live.com",
+   "office.com",
+   "microsoft.com"
+  ],
+  "office365": [
+   "office.com",
+   "office365.com",
+   "microsoft.com"
+  ],
+  "apple": [
+   "apple.com"
+  ],
+  "icloud": [
+   "icloud.com",
+   "apple.com"
+  ],
+  "amazon": [
+   "amazon.com",
+   "amazon.in",
+   "amazon.co.uk",
+   "amazon.de",
+   "amazonaws.com",
+   "media-amazon.com"
+  ],
+  "facebook": [
+   "facebook.com",
+   "fb.com",
+   "facebookmail.com"
+  ],
+  "instagram": [
+   "instagram.com"
+  ],
+  "whatsapp": [
+   "whatsapp.com",
+   "whatsapp.net"
+  ],
+  "netflix": [
+   "netflix.com"
+  ],
+  "linkedin": [
+   "linkedin.com"
+  ],
+  "dropbox": [
+   "dropbox.com"
+  ],
+  "docusign": [
+   "docusign.com",
+   "docusign.net"
+  ],
+  "dhl": [
+   "dhl.com",
+   "dhl.de"
+  ],
+  "fedex": [
+   "fedex.com"
+  ],
+  "ebay": [
+   "ebay.com",
+   "ebay.co.uk",
+   "ebay.in"
+  ],
+  "hsbc": [
+   "hsbc.com",
+   "hsbc.co.in",
+   "hsbc.co.uk"
+  ],
+  "hdfcbank": [
+   "hdfcbank.com",
+   "hdfcbank.net",
+   "hdfc.bank.in"
+  ],
+  "icicibank": [
+   "icicibank.com",
+   "icici.bank.in"
+  ],
+  "onlinesbi": [
+   "onlinesbi.sbi",
+   "onlinesbi.com"
+  ],
+  "paytm": [
+   "paytm.com",
+   "paytm.in"
+  ],
+  "phonepe": [
+   "phonepe.com"
+  ],
+  "flipkart": [
+   "flipkart.com"
+  ],
+  "wellsfargo": [
+   "wellsfargo.com"
+  ],
+  "bankofamerica": [
+   "bankofamerica.com"
+  ],
+  "zoom": [
+   "zoom.us",
+   "zoom.com"
+  ],
+  "steam": [
+   "steampowered.com",
+   "steamcommunity.com"
+  ],
+  "github": [
+   "github.com",
+   "github.io",
+   "githubusercontent.com"
+  ]
+ },
+ "DISPLAY": {
+  "paypal": "PayPal",
+  "linkedin": "LinkedIn",
+  "whatsapp": "WhatsApp",
+  "docusign": "DocuSign",
+  "dhl": "DHL",
+  "fedex": "FedEx",
+  "ebay": "eBay",
+  "hsbc": "HSBC",
+  "hdfcbank": "HDFC Bank",
+  "icicibank": "ICICI Bank",
+  "onlinesbi": "SBI",
+  "phonepe": "PhonePe",
+  "wellsfargo": "Wells Fargo",
+  "bankofamerica": "Bank of America",
+  "github": "GitHub",
+  "icloud": "iCloud",
+  "office365": "Office 365"
+ },
+ "SHORTENERS": [
+  "bit.ly",
+  "buff.ly",
+  "cutt.ly",
+  "goo.gl",
+  "is.gd",
+  "ow.ly",
+  "qrco.de",
+  "rb.gy",
+  "rebrand.ly",
+  "s.id",
+  "shorturl.at",
+  "t.co",
+  "t.ly",
+  "tiny.cc",
+  "tinyurl.com"
+ ],
+ "OPEN_HOSTS": [
+  "docs.google.com",
+  "drive.google.com",
+  "forms.gle",
+  "forms.office.com",
+  "script.google.com",
+  "sites.google.com",
+  "storage.googleapis.com"
+ ],
+ "OPEN_DOMAINS": [
+  "000webhostapp.com",
+  "amazonaws.com",
+  "appspot.com",
+  "blogspot.com",
+  "dropbox.com",
+  "firebaseapp.com",
+  "github.io",
+  "googleapis.com",
+  "herokuapp.com",
+  "netlify.app",
+  "pages.dev",
+  "sharepoint.com",
+  "tumblr.com",
+  "web.app",
+  "weebly.com",
+  "wix.com",
+  "wixsite.com",
+  "wordpress.com"
+ ],
+ "RISKY_TLDS": [
+  "buzz",
+  "cam",
+  "cf",
+  "click",
+  "ga",
+  "gq",
+  "icu",
+  "ml",
+  "mov",
+  "rest",
+  "tk",
+  "top",
+  "xyz",
+  "zip"
+ ],
+ "CONTROLLED": [
+  ".gov",
+  ".gov.in",
+  ".nic.in",
+  ".ac.in",
+  ".edu",
+  ".edu.in",
+  ".bank.in",
+  ".mil",
+  ".gov.uk",
+  ".ac.uk"
+ ],
+ "BAIT": [
+  "login",
+  "signin",
+  "sign-in",
+  "verify",
+  "secure",
+  "account",
+  "update",
+  "confirm",
+  "password",
+  "banking",
+  "wallet",
+  "unlock",
+  "suspend",
+  "recover",
+  "billing"
+ ]
+}

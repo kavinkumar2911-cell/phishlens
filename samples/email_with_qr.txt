@@ -1,0 +1,36 @@
+From: IT Helpdesk <helpdesk@it-support.example>
+To: you@college.example
+Subject: Set up your new sign-in
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1076614784483409235=="
+
+--===============1076614784483409235==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Hello, please scan the attached code with your phone to keep your access.
+
+--===============1076614784483409235==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="code.png"
+MIME-Version: 1.0
+
+iVBORw0KGgoAAAANSUhEUgAAAZoAAAGaAQAAAAAefbjOAAADVUlEQVR4Xu1c223jQAwkTwLyKQNX
+QEqRO0hJqek60JaiAg6wPg3I4GFIrrS28xH/HBCK/HDiFxCtZofDITcs9HKUXy9/hYjySx65ELkQ
+95GISEQkIr6M3Bo/aWuwR29/NJ+X3l87L8xES/3AWd/Pm/uTbu6rIQga9celwwPhtZVkGgSyU1/D
+w/a5KRERGBH15oIFQADOAsub8OcMehiubLzBlUGSI7Y4xtYYRPg8XFkmpYe5ryg52kJ8IyIiwpXD
+HoW7VQoTgRrAEWsvtKRaPpxaHkRkwlWPlxvzZ5UVNF460Uyi2uIA6fOliMgRfk1Fi4mTLkcnRKg1
+rK5YlEVuVmwkIuKTpWWNxsouJ2JPE8NKUk4dEQ33XnfgrfFaRFyIWn1enB600gQERCYgQp827yKy
++oycPh0RgACNuwthVgTCYEHkKiMR0UZgjtCAijSvSjWmwwKUgQcQhflUyREH4Ai93WpSAhHGDAaL
+DSqqNxIR4Tmi9SPGuV+Jlt8rjX/ehEe59ZY7yjuMy+Fv/XBEssxrqmHbvm1uKFtUjlBtYb0OiM/U
+EeE5Yut0OQQ8Lwxwo1BwaJPLZQWwkToiurLcyNJFJfwIaExAZX5wrd5q/ZEM6xFxIWr1qbLRrIi2
+3PTCs1JGZo3jZI06AVG9h+pL7ToCrdBExFEQYW0stSbddnC70nUEOCL9iOeImzW8sWkVhkrJOjRl
+oVlDnYlUltGV5V1xYTgAHzQ1p2sLLz0SEcdAxN7a2rPGzgxOGbvHHZEs85ruHCptaey1hj01U9v8
+iK0ISY6IzhGNi82YspVyriP648wwsFe8Ac1pszOI3E8HWYhxxj1XeQkpWd5BCPoaDm1AWxxkIb4d
+EbdG09fw5oZKyZomvBGuRzWyr/EUERFhmaAOUHarDtQJBisVDDxO+A39UITb2BEXIq/pQVkqQdSB
+un2MbnchDBGpLMMry8czXaYZNEa5sqEEk9oqMPLc53EQsYVqBlQYMulxYBuWqToia43wHPF8put0
+ISkf0BaDEOMEKHiDpLBKTkTm3MALURGhJzJcVPZahwot/SrlQ+f2u7WKz0REExG3RjMfcTdy7aZE
+2+bQXkd6ltERwfmfyTIThkd5RC7Pa8qdmzv3y8it8d+3xj9d1p7jnzSitAAAAABJRU5ErkJggg==
+
+--===============1076614784483409235==--
